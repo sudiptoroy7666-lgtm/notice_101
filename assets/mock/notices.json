@@ -1,0 +1,142 @@
+{
+  "notices": [
+    {
+      "id": "n_001",
+      "category": "classes",
+      "title_en": "Class rescheduled",
+      "title_bn": "ক্লাসের সময় পরিবর্তন",
+      "body_en": "Tomorrow's Math class moves from 4 PM to 5 PM.",
+      "body_bn": "আগামীকালের গণিত ক্লাস বিকাল ৪টার বদলে ৫টায় হবে।",
+      "published_at": "09:45:00",
+      "is_read": false,
+      "age_minutes": 120
+    },
+    {
+      "id": "n_002",
+      "category": "general",
+      "title_en": "Holiday notice",
+      "title_bn": "ছুটির বিজ্ঞপ্তি",
+      "body_en": "Classes will be off on Monday for the national holiday.",
+      "body_bn": "জাতীয় ছুটির কারণে সোমবার ক্লাস বন্ধ থাকবে।",
+      "published_at": "11:59:59",
+      "is_read": true,
+      "age_minutes": 2880
+    },
+    {
+      "id": "n_003",
+      "category": "exams",
+      "title_en": "Exam reminder",
+      "title_bn": "পরীক্ষার অনুস্মারক",
+      "body_en": "Model Test 2 starts tomorrow at 10 AM. Be ready 10 minutes early.",
+      "body_bn": "মডেল টেস্ট ২ আগামীকাল সকাল ১০টায় শুরু হবে। ১০ মিনিট আগে প্রস্তুত থাকুন।",
+      "published_at": "16:00:01",
+      "is_read": false,
+      "age_minutes": 45
+    },
+    {
+      "id": "n_004",
+      "category": "general",
+      "title_en": "App update available",
+      "title_bn": "অ্যাপের নতুন সংস্করণ এসেছে",
+      "body_en": "Update the app to get the latest fixes and features.",
+      "body_bn": "সর্বশেষ ফিক্স ও ফিচার পেতে অ্যাপ আপডেট করুন।",
+      "published_at": "17:30:00",
+      "is_read": true,
+      "age_minutes": 4320
+    },
+    {
+      "id": "n_005",
+      "category": "classes",
+      "title_en": "Live class recording available",
+      "title_bn": "লাইভ ক্লাসের রেকর্ডিং পাওয়া যাচ্ছে",
+      "body_en": "Yesterday's English class recording is now available.",
+      "body_bn": "গতকালের ইংরেজি ক্লাসের রেকর্ডিং এখন পাওয়া যাচ্ছে।",
+      "published_at": "19:00:00",
+      "is_read": true,
+      "age_minutes": 5760
+    },
+    {
+      "id": "n_006",
+      "category": "exams",
+      "title_en": "Exam routine published",
+      "title_bn": "পরীক্ষার রুটিন প্রকাশিত হয়েছে",
+      "body_en": "The semester examination routine is now available. Please check your subject-wise dates and arrive at the hall on time.",
+      "body_bn": "সেমিস্টার পরীক্ষার রুটিন প্রকাশ করা হয়েছে। বিষয়ভিত্তিক তারিখ দেখে নিন এবং সময়মতো পরীক্ষার হলে উপস্থিত থাকুন।",
+      "published_at": "08:00:00",
+      "is_read": false,
+      "age_minutes": 120,
+      "attachment_label": "Exam routine",
+      "attachment_url": "https://example.edu/notices/exam-routine"
+    },
+    {
+      "id": "n_007",
+      "category": "classes",
+      "title_en": "New live class added",
+      "title_bn": "নতুন লাইভ ক্লাস যোগ হয়েছে",
+      "body_en": "An additional Physics revision class has been scheduled for tomorrow. The joining details will be shared before the session.",
+      "body_bn": "আগামীকালের জন্য পদার্থবিজ্ঞানের একটি অতিরিক্ত রিভিশন ক্লাস নির্ধারণ করা হয়েছে। ক্লাসের আগে যোগদানের তথ্য জানানো হবে।",
+      "published_at": "08:30:00",
+      "is_read": false,
+      "age_minutes": 1500
+    },
+    {
+      "id": "n_008",
+      "category": "general",
+      "title_en": "Fee reminder",
+      "title_bn": "ফি পরিশোধের অনুস্মারক",
+      "body_en": "Please clear any outstanding tuition fees by the published deadline. Contact the accounts office if you need assistance.",
+      "body_bn": "নির্ধারিত সময়সীমার মধ্যে বকেয়া টিউশন ফি পরিশোধ করুন। প্রয়োজন হলে হিসাব শাখায় যোগাযোগ করুন।",
+      "published_at": "10:15:00",
+      "is_read": true,
+      "age_minutes": 4320,
+      "attachment_label": "Payment information",
+      "attachment_url": "https://example.edu/notices/fee-information"
+    },
+    {
+      "id": "n_009",
+      "category": "exams",
+      "title_en": "Result published",
+      "title_bn": "ফলাফল প্রকাশিত হয়েছে",
+      "body_en": "The recent assessment result has been published. Sign in to the student portal to review your marks.",
+      "body_bn": "সাম্প্রতিক মূল্যায়নের ফলাফল প্রকাশ করা হয়েছে। নম্বর দেখতে শিক্ষার্থী পোর্টালে প্রবেশ করুন।",
+      "published_at": "12:30:00",
+      "is_read": false,
+      "age_minutes": 240
+    },
+    {
+      "id": "n_010",
+      "category": "classes",
+      "title_en": "Assignment due Friday",
+      "title_bn": "শুক্রবারের মধ্যে অ্যাসাইনমেন্ট জমা দিন",
+      "body_en": "Submit your programming assignment by Friday at 5 PM. Upload the source files and include your student ID in the submission.",
+      "body_bn": "শুক্রবার বিকাল ৫টার মধ্যে প্রোগ্রামিং অ্যাসাইনমেন্ট জমা দিন। সোর্স ফাইল আপলোড করুন এবং জমা দেওয়ার সময় শিক্ষার্থী আইডি উল্লেখ করুন।",
+      "published_at": "13:00:00",
+      "is_read": false,
+      "age_minutes": 180,
+      "attachment_label": "Assignment brief",
+      "attachment_url": "https://example.edu/notices/assignment-brief"
+    },
+    {
+      "id": "n_011",
+      "category": "general",
+      "title_en": "Library hours changed",
+      "title_bn": "লাইব্রেরির সময়সূচি পরিবর্তন হয়েছে",
+      "body_en": "The library will close one hour earlier this Thursday due to scheduled maintenance.",
+      "body_bn": "নির্ধারিত রক্ষণাবেক্ষণের কারণে এই বৃহস্পতিবার লাইব্রেরি এক ঘণ্টা আগে বন্ধ হবে।",
+      "published_at": "14:45:00",
+      "is_read": true,
+      "age_minutes": 6000
+    },
+    {
+      "id": "n_012",
+      "category": "exams",
+      "title_en": "Practical exam venue",
+      "title_bn": "ব্যবহারিক পরীক্ষার স্থান",
+      "body_en": "The practical examination will take place in Lab 3 instead of the regular classroom. Please arrive 15 minutes before the start time.",
+      "body_bn": "ব্যবহারিক পরীক্ষা নিয়মিত শ্রেণিকক্ষের পরিবর্তে ল্যাব ৩-এ অনুষ্ঠিত হবে। শুরুর ১৫ মিনিট আগে উপস্থিত থাকুন।",
+      "published_at": "15:20:00",
+      "is_read": false,
+      "age_minutes": 360
+    }
+  ]
+}
