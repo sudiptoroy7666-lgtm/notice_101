@@ -1,0 +1,52 @@
+{
+  "app": {"title": "Notices"},
+  "filters": {"all": "All", "unread": "Unread"},
+  "labels": {"new": "New", "attachment": "Attachment"},
+  "category": {"exams": "Exams", "classes": "Classes", "general": "General"},
+  "actions": {
+    "markAllRead": "Mark all read",
+    "markUnread": "Mark as unread",
+    "retry": "Retry",
+    "clearFilters": "Clear filters",
+    "changeLanguage": "Change language",
+    "changeTheme": "Change theme"
+  },
+  "states": {
+    "loadErrorTitle": "Couldn't load notices",
+    "loadErrorMessage": "Check your connection and try again.",
+    "emptyTitle": "No notices yet",
+    "emptyMessage": "New notices from your school will appear here.",
+    "caughtUpTitle": "You're all caught up",
+    "caughtUpMessage": "There are no unread notices.",
+    "filteredEmptyTitle": "No matching notices",
+    "filteredEmptyMessage": "Try another category or clear your filters."
+  },
+  "time": {
+    "justNow": "Just now",
+    "minutesAgo": "{count} min ago",
+    "hoursAgo": "{count} h ago",
+    "yesterday": "Yesterday"
+  },
+  "snack": {
+    "readFailed": "Couldn't mark as read",
+    "unreadFailed": "Couldn't mark as unread",
+    "markAllFailed": "Couldn't mark all notices as read",
+    "refreshFailed": "Couldn't refresh notices",
+    "undoFailed": "Couldn't undo that change",
+    "persistenceWarning": "Saved for this session, but couldn't save on this device.",
+    "retry": "RETRY",
+    "undo": "UNDO",
+    "markedRead": "Notice marked as read",
+    "markedUnread": "Notice marked as unread"
+  },
+  "debug": {
+    "title": "Mock API controls",
+    "failNextLoad": "Fail the next load",
+    "failNextSave": "Fail the next save",
+    "forceEmpty": "Return an empty notice list",
+    "reload": "Reload now",
+    "hint": "Long-press the screen title to open these controls. Each failure is used once."
+  },
+  "swipe": {"markRead": "Mark read", "markUnread": "Mark unread"},
+  "a11y": {"unread": "Unread"}
+}
