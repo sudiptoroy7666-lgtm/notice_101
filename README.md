@@ -116,19 +116,12 @@ The included tests cover:
 - Keeping an expanded read notice visible in the Unread filter.
 - Saving and restoring read-state overrides through SharedPreferences.
 
-Manual verification should also cover the Loading, Empty, Error, retry, theme, and language states, plus the optional swipe and attachment behaviours.
-
-## Submission checklist
-
-- [ ] Run `dart run build_runner build --delete-conflicting-outputs`.
-- [ ] Run `dart format --set-exit-if-changed .`.
-- [ ] Run `flutter analyze` with no issues.
-- [ ] Run `flutter test` successfully.
-- [ ] Make at least three meaningful Git commits (five are planned).
-- [ ] Capture screenshots for Notices, Expanded, Save failed, Loading, Empty, Error, Unread empty, Bangla, and Dark.
-- [ ] Record a short walkthrough (approximately 30 seconds).
-- [ ] Keep this README and `docs/AI_PROMPTS.md` with the submission.
 
 ## AI usage log
 
 See [`docs/AI_PROMPTS.md`](docs/AI_PROMPTS.md) for the project prompt log.
+
+## Screenshots and recording
+
+Screenshots and recordings are available at git releases .
+
